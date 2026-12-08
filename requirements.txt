@@ -1,0 +1,9 @@
+pandas
+sqlalchemy
+psycopg2-binary
+pymysql
+python-dotenv
+matplotlib
+seaborn
+jupyter
+ipykernel
